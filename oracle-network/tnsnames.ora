@@ -1,0 +1,12 @@
+einvtst_high = (description= (retry_count=20)(retry_delay=3)(address=(protocol=tcps)(port=15220)(host=localhost))(connect_data=(service_name=gd4d01c5ed5180a_einvtst_high.adb.oraclecloud.com))(security=(ssl_server_dn_match=no)))
+
+einvtst_medium = (description= (retry_count=20)(retry_delay=3)(address=(protocol=tcps)(port=15220)(host=localhost))(connect_data=(service_name=gd4d01c5ed5180a_einvtst_medium.adb.oraclecloud.com))(security=(ssl_server_dn_match=no)))
+
+einvtst_low = (description= (retry_count=20)(retry_delay=3)(address=(protocol=tcps)(port=15220)(host=localhost))(connect_data=(service_name=gd4d01c5ed5180a_einvtst_low.adb.oraclecloud.com))(security=(ssl_server_dn_match=no)))
+
+einvtst_tp = (description= (retry_count=20)(retry_delay=3)(address=(protocol=tcps)(port=15220)(host=localhost))(connect_data=(service_name=gd4d01c5ed5180a_einvtst_tp.adb.oraclecloud.com))(security=(ssl_server_dn_match=no)))
+
+einvtst_tpurgent = (description= (retry_count=20)(retry_delay=3)(address=(protocol=tcps)(port=15220)(host=localhost))(connect_data=(service_name=gd4d01c5ed5180a_einvtst_tpurgent.adb.oraclecloud.com))(security=(ssl_server_dn_match=no)))
+
+
+

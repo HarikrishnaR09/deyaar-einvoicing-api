@@ -1,0 +1,22 @@
+server:
+  port: 8030
+
+spring:
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 10MB
+
+deyaar:
+  public-base-url: ${DEYAAR_PUBLIC_BASE_URL:http://localhost:8030}
+  upload-folder: ${DEYAAR_UPLOAD_FOLDER:/home/hari/projects/marmin/uae/invoice-bulk-uploader/drop/ui}
+  oracle:
+    url: jdbc:oracle:thin:@${ORACLE_TNS_ALIAS:einvtst_high}
+    username: ${ORACLE_USER:EINV_STG}
+    tns-admin: ${ORACLE_TNS_ADMIN:/home/hari/projects/marmin/uae/deyaar-oracle-einvoicing-api/oracle-network}
+    wallet: ${ORACLE_WALLET:/home/hari/Wallet_EINVTST_BAST}
+
+auth:
+  service:
+    url: http://127.0.0.1
+

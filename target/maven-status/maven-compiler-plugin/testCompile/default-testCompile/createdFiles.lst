@@ -1,0 +1,11 @@
+org/deyaar/einvoicing/document/DocumentServiceTest$2.class
+org/deyaar/einvoicing/marmin/MarminClientTest.class
+org/deyaar/einvoicing/master/MasterValidatorTest.class
+org/deyaar/einvoicing/document/DocumentServiceTest$1.class
+org/deyaar/einvoicing/marmin/WebhookSignatureTest.class
+org/deyaar/einvoicing/document/DocumentServiceTest.class
+org/deyaar/einvoicing/document/MarminRequestReadTest.class
+org/deyaar/einvoicing/document/DocumentValidatorTest.class
+org/deyaar/einvoicing/document/DocumentServiceTest$3.class
+org/deyaar/einvoicing/document/DocumentServiceTest$RecordingStore.class
+org/deyaar/einvoicing/marmin/MarminTokenClientTest.class

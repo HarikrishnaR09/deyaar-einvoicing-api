@@ -1,0 +1,7 @@
+/home/hari/projects/marmin/uae/deyaar-oracle-einvoicing-api/src/test/java/org/deyaar/einvoicing/document/DocumentServiceTest.java
+/home/hari/projects/marmin/uae/deyaar-oracle-einvoicing-api/src/test/java/org/deyaar/einvoicing/document/DocumentValidatorTest.java
+/home/hari/projects/marmin/uae/deyaar-oracle-einvoicing-api/src/test/java/org/deyaar/einvoicing/document/MarminRequestReadTest.java
+/home/hari/projects/marmin/uae/deyaar-oracle-einvoicing-api/src/test/java/org/deyaar/einvoicing/marmin/MarminClientTest.java
+/home/hari/projects/marmin/uae/deyaar-oracle-einvoicing-api/src/test/java/org/deyaar/einvoicing/marmin/MarminTokenClientTest.java
+/home/hari/projects/marmin/uae/deyaar-oracle-einvoicing-api/src/test/java/org/deyaar/einvoicing/marmin/WebhookSignatureTest.java
+/home/hari/projects/marmin/uae/deyaar-oracle-einvoicing-api/src/test/java/org/deyaar/einvoicing/master/MasterValidatorTest.java
